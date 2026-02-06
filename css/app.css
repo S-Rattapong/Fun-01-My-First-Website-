@@ -1,0 +1,64 @@
+html,body {
+    margin: 0px;
+}
+
+header {
+    background-color: #EB8716;
+    color: #fff;
+    width: 98%;
+    height: 200px;
+    margin: 1%;
+}
+
+header h1 {
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sansserif;
+    padding: 60px;
+    font-size: 50px;
+    margin: 1%
+}
+
+.wrapper1 h1 {
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sansserif;
+    padding: 50px;
+    text-align: center;
+}
+
+.wrapper {
+    background-color: #ffffff;
+    width: 98%;
+    height: 400px;
+    margin: 1%;
+}
+
+.wrapper1 {
+    background-color: #EB8716;
+    width: 98%;
+    height: 150px;
+    margin: 1%;
+}
+.wrapper2 {
+    background-color: #EB8716;
+    width: 98%;
+    height: 100px;
+    margin: 1%;
+}
+
+.wrapper .page {
+    width: 24%;
+    height: 180px;
+    background-color: #EB8716;
+    display: inline-block;
+    margin: 0.25%;
+}
+
+.image_link{
+    height: 160px;
+    width: 18.5vw;
+    margin: 4% 0 2% 10%;
+}
+
+.image_link:hover{
+    filter: grayscale(70%);
+}
